@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FixItEasy — DIY & Home Improvement Made Simple</title>
+  <meta name="description" content="Fix anything in your home with easy step-by-step guides. No experience needed. Perfect for beginners, homeowners, and renters. Free DIY tutorials, tool reviews, and cost calculators.">
+  <meta name="keywords" content="DIY, home improvement, home repair, how-to guides, beginner DIY, homeowner tips, renter fixes">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="FixItEasy — DIY & Home Improvement Made Simple">
+  <meta property="og:description" content="Fix anything in your home with easy step-by-step guides. No experience needed.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://fixiteasy.com">
+  <meta property="og:image" content="https://images.pexels.com/photos/6969836/pexels-photo-6969836.jpeg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FixItEasy — DIY & Home Improvement Made Simple">
+  <meta name="twitter:description" content="Fix anything in your home with easy step-by-step guides.">
+
+  <link rel="icon" type="image/svg+xml" href="/vite.svg">
+  <link rel="canonical" href="https://fixiteasy.com">
+
+  <!-- Schema.org LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "FixItEasy",
+    "description": "DIY & Home Improvement Guides for Beginners",
+    "url": "https://fixiteasy.com",
+    "logo": "https://fixiteasy.com/logo.png",
+    "sameAs": [
+      "https://www.youtube.com/@fixiteasy",
+      "https://www.pinterest.com/fixiteasy"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US"
+    }
+  }
+  </script>
+
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXXX"
+       crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="/" class="logo">
+        <div class="logo-icon">🔧</div>
+        <span>FixItEasy</span>
+      </a>
+
+      <nav class="nav">
+        <a href="/" class="nav-link active">Home</a>
+        <a href="/guides/index.html" class="nav-link">Guides</a>
+        <a href="/tools/index.html" class="nav-link">Tool Reviews</a>
+        <a href="/calculator/index.html" class="nav-link">Cost Calculator</a>
+        <a href="/blog/index.html" class="nav-link">Blog</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" aria-label="Toggle theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+        </button>
+        <button class="mobile-menu-btn" aria-label="Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav">
+      <a href="/">Home</a>
+      <a href="/guides/index.html">Guides</a>
+      <a href="/tools/index.html">Tool Reviews</a>
+      <a href="/calculator/index.html">Cost Calculator</a>
+      <a href="/blog/index.html">Blog</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span>🏠</span>
+            <span>Trusted by 50,000+ homeowners</span>
+          </div>
+          <h1 class="hero-title">Fix Anything in Your Home — <span>No Experience Needed</span></h1>
+          <p class="hero-subtitle">Step-by-step guides, tool reviews, and cost calculators for beginners. Save money and learn new skills with our easy DIY tutorials.</p>
+
+          <form class="search-wrapper" action="/search.html" method="GET">
+            <div class="search-bar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <input type="text" name="q" placeholder="How do I fix a leaky faucet?" aria-label="Search for DIY guides">
+              <button type="submit" class="search-btn">Search</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ad Banner -->
+    <div class="container">
+      <div class="ad-slot ad-banner">
+        <ins class="adsbygoogle"
+     style="display:block;"
+     data-ad-client="ca-pub-XXXXXXXXXXXXXXXXX"
+     data-ad-slot="1111111111"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </div>
+
+    <!-- Categories Section -->
+    <section class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title">Browse by Category</h2>
+          <p class="section-subtitle">Choose your project type and get started</p>
+        </header>
+
+        <div class="categories-grid">
+          <a href="/category/painting.html" class="category-card">
+            <div class="category-icon">🎨</div>
+            <span class="category-name">Painting</span>
+          </a>
+          <a href="/category/plumbing.html" class="category-card">
+            <div class="category-icon">🚿</div>
+            <span class="category-name">Plumbing</span>
+          </a>
+          <a href="/category/flooring.html" class="category-card">
+            <div class="category-icon">🪵</div>
+            <span class="category-name">Flooring</span>
+          </a>
+          <a href="/category/electrical.html" class="category-card">
+            <div class="category-icon">💡</div>
+            <span class="category-name">Electrical</span>
+          </a>
+          <a href="/category/storage.html" class="category-card">
+            <div class="category-icon">📦</div>
+            <span class="category-name">Storage</span>
+          </a>
+          <a href="/category/outdoor.html" class="category-card">
+            <div class="category-icon">🌿</div>
+            <span class="category-name">Outdoor</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="section section-alt">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title">Featured Project Guides</h2>
+          <p class="section-subtitle">Our most popular step-by-step tutorials</p>
+        </header>
+
+        <div class="projects-grid">
+          <!-- Painting Project -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="https://images.pexels.com/photos/5915456/pexels-photo-5915456.jpeg" alt="Painting a room" loading="lazy">
+              <span class="project-badge">Beginner</span>
+            </div>
+            <div class="project-content">
+              <span class="project-category">Painting</span>
+              <h3 class="project-title">How to Paint a Room Like a Pro</h3>
+              <div class="project-meta">
+                <span class="project-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  4-6 hours
+                </span>
+                <span class="project-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+                  $50-150
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Plumbing Project -->
+          <article class="project-card">
+            <a href="/guides/patch-drywall.html" style="display:block;">
+              <div class="project-image">
+                <img src="https://images.pexels.com/photos/6969836/pexels-photo-6969836.jpeg" alt="Patching drywall" loading="lazy">
+                <span class="project-badge">Beginner</span>
+              </div>
+              <div class="project-content">
+                <span class="project-category">Drywall</span>
+                <h3 class="project-title">How to Patch a Hole in Drywall</h3>
+                <div class="project-meta">
+                  <span class="project-meta-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    1-2 hours
+                  </span>
+                  <span class="project-meta-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+                    $20-40
+                  </span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <!-- Flooring Project -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="https://images.pexels.com/photos/6492385/pexels-photo-6492385.jpeg" alt="Installing laminate flooring" loading="lazy">
+              <span class="project-badge intermediate">Intermediate</span>
+            </div>
+            <div class="project-content">
+              <span class="project-category">Flooring</span>
+              <h3 class="project-title">Install Laminate Flooring</h3>
+              <div class="project-meta">
+                <span class="project-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  6-8 hours
+                </span>
+                <span class="project-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+                  $300-800
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Electrical Project -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="https://images.pexels.com/photos/5691722/pexels-photo-5691722.jpeg" alt="Installing a light fixture" loading="lazy">
+              <span class="project-badge">Beginner</span>
+            </div>
+            <div class="project-content">
+              <span class="project-category">Electrical</span>
+              <h3 class="project-title">Replace a Light Fixture</h3>
+              <div class="project-meta">
+                <span class="project-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  30-60 min
+                </span>
+                <span class="project-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+                  $20-100
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Storage Project -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="https://images.pexels.com/photos/6746936/pexels-photo-6746936.jpeg" alt="Installing shelf brackets" loading="lazy">
+              <span class="project-badge">Beginner</span>
+            </div>
+            <div class="project-content">
+              <span class="project-category">Storage</span>
+              <h3 class="project-title">Install Floating Shelves</h3>
+              <div class="project-meta">
+                <span class="project-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  1-2 hours
+                </span>
+                <span class="project-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+                  $30-80
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Plumbing Basics -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="https://images.pexels.com/photos/6492385/pexels-photo-6492385.jpeg" alt="Fixing a leaky faucet" loading="lazy">
+              <span class="project-badge">Beginner</span>
+            </div>
+            <div class="project-content">
+              <span class="project-category">Plumbing</span>
+              <h3 class="project-title">Fix a Leaky Faucet</h3>
+              <div class="project-meta">
+                <span class="project-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  30 min
+                </span>
+                <span class="project-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+                  $5-20
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="text-center mt-4">
+          <a href="/guides/index.html" class="btn btn-primary btn-lg">View All Guides</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why FixItEasy -->
+    <section class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title">Why Homeowners Trust FixItEasy</h2>
+        </header>
+
+        <div class="categories-grid" style="grid-template-columns: repeat(2, 1fr);">
+          <div class="category-card" style="cursor: default;">
+            <div class="category-icon">✅</div>
+            <span class="category-name">Step-by-Step Photos</span>
+          </div>
+          <div class="category-card" style="cursor: default;">
+            <div class="category-icon">💰</div>
+            <span class="category-name">Budget-Friendly Tips</span>
+          </div>
+          <div class="category-card" style="cursor: default;">
+            <div class="category-icon">🎥</div>
+            <span class="category-name">Video Tutorials</span>
+          </div>
+          <div class="category-card" style="cursor: default;">
+            <div class="category-icon">🛡️</div>
+            <span class="category-name">Safety First Guides</span>
+          </div>
+          <div class="category-card" style="cursor: default;">
+            <div class="category-icon">📱</div>
+            <span class="category-name">Mobile-Friendly</span>
+          </div>
+          <div class="category-card" style="cursor: default;">
+            <div class="category-icon">🗣️</div>
+            <span class="category-name">Expert-Sourced Tips</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <div class="logo-icon">🔧</div>
+            <span>FixItEasy</span>
+          </a>
+          <p>Making home improvement easy for everyone. Free guides, honest tool reviews, and cost calculators to help you tackle any project with confidence.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Popular Guides</h4>
+          <ul class="footer-links">
+            <li><a href="/guides/patch-drywall.html">Patch Drywall</a></li>
+            <li><a href="/category/painting.html">Paint a Room</a></li>
+            <li><a href="/category/plumbing.html">Fix a Leaky Faucet</a></li>
+            <li><a href="/category/electrical.html">Replace a Light Fixture</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Categories</h4>
+          <ul class="footer-links">
+            <li><a href="/category/painting.html">Painting</a></li>
+            <li><a href="/category/plumbing.html">Plumbing</a></li>
+            <li><a href="/category/flooring.html">Flooring</a></li>
+            <li><a href="/category/electrical.html">Electrical</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="/calculator/index.html">Cost Calculator</a></li>
+            <li><a href="/tools/index.html">Tool Reviews</a></li>
+            <li><a href="/blog/index.html">Blog</a></li>
+            <li><a href="/about.html">About Us</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 FixItEasy. All rights reserved.</p>
+        <p>
+          <a href="/privacy.html">Privacy Policy</a> ·
+          <a href="/terms.html">Terms of Service</a> ·
+          <a href="/sitemap.xml">Sitemap</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>

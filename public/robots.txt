@@ -1,0 +1,10 @@
+# robots.txt for FixItEasy
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://fixiteasy.com/sitemap.xml
+
+# Disallow admin or private paths (add as needed)
+# Disallow: /admin/
+# Disallow: /private/
